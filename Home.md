@@ -1,9 +1,9 @@
 Welcome to the 190520_MovieApp wiki!
-
+![](C:\Users\조혜진\Desktop)
 # INDEX
 ## 1. Introduction 
- ### -aaaa
-  ### =eee
+ ### -aaaaa
+bbb
 
 ## 2. Whole system
  -aaaa
