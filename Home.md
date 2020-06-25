@@ -1,10 +1,10 @@
 Welcome to the 190520_MovieApp wiki!
 
-![대체텍스트](C:\Users\조혜진\Desktop "butterfly")
+![대체텍스트](![](C:\Users\조혜진\Desktop\butterfly) "butterfly")
 
 # INDEX
 ## 1. Introduction 
- ### -aaaaa
+### -aaaaa
 bbb
 
 ## 2. Whole system
