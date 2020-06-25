@@ -1,5 +1,7 @@
 Welcome to the 190520_MovieApp wiki!
-![](C:\Users\조혜진\Desktop)
+
+![대체텍스트](/wp.png "butterfly")
+
 # INDEX
 ## 1. Introduction 
  ### -aaaaa
